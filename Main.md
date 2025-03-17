@@ -1,5 +1,5 @@
-# Welcome to the CS_690 Medicine Tracker Project wiki!
-Scenario: "_A Day in the Life of Rachel_
+# Welcome to the CS 690 Medicine Tracker Project wiki!
+**Scenario:** "_A Day in the Life of Rachel_
 
 _Morning_
 
