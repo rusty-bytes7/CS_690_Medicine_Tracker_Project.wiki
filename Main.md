@@ -1,6 +1,6 @@
 # Welcome to the CS 690 Medicine Tracker Project wiki!
 ### **Scenario:** 
-"_A Day in the Life of Rachel_
+"<u>_A Day in the Life of Rachel_</u>
 
 _Morning_
 
@@ -35,3 +35,10 @@ Back home, Rachel flips through her notebook, hoping to find where she wrote dow
 As she brushes her teeth, she thinks, “There has to be a simpler way to keep all this organized.”"
 
 
+***
+### **Business Requirement:**
+
+
+***
+### **Use Cases:**
+* Functional and Non-functional Requirements as issues (with priority labels) with links here
