@@ -42,7 +42,7 @@ Provide users with an easy-to-use digital solution for tracking medications and 
 ***
 ### **Use Cases:**
 * Functional and Non-functional Requirements as issues (with priority labels) with links here
-* Use Case 1: Medication and Supplement Tracking
+* **Use Case 1: Medication and Supplement Tracking**
   * Actors: Primary user and medication tracker system
   * Preconditions: User has properly installed application/program
   * Trigger: User realizes they need a better way to track their medications and/or supplements
@@ -56,10 +56,43 @@ Provide users with an easy-to-use digital solution for tracking medications and 
   * Post Conditions:
     * Medication info added to text file or database
     * User can view medication in application
-* Use Case 2: Track medication reminders
-* Use Case 3: View medication list for a user
-* Use Case 4: Remove or modify medication from list for a user
-* Use Case 5: Add pet's/family member's/child's medication to list
+* **Use Case 2: Track medication reminders**
+  * Actors: Primary user and medication tracker system
+    * Preconditions: User has properly installed application/program and has at least 1 medication stores in the database
+    * Trigger: User wants to see their full list of reminders for their medications
+    * Main Flow:
+      1. User opens app and menu is displayed
+      1. User selects "View medication reminders"
+      1. User navigates to user for whom they want reminder info
+      1. App displays list of reminders for medications
+    * Post Conditions:
+      * Database not changed, only viewed
+* **Use Case 3: View overall medication list for a user**
+  * Actors: Primary user and medication tracker system
+    * Preconditions: User has properly installed application/program and has at least 1 medication stored in the database
+    * Trigger: User wants to see their full list of reminders for their medications
+    * Main Flow:
+      1. User opens app and menu is displayed
+      1. User selects "View medication list"
+      1. User navigates to user for whom they want medication info
+      1. App displays list of medications
+    * Post Conditions:
+      * Database not changed, only viewed
+* **Use Case 4: Remove or modify medication from list for a user**
+    * Actors: Primary user and medication tracker system
+    * Preconditions: User has properly installed application/program and has at least 1 medication stored in the database
+    * Trigger: User wants to delete or modify a medication
+    * Main Flow:
+      1. User opens app and menu is displayed
+      1. User selects "Delete or modify a medication"
+      1. User navigates to user for whom they want to delete/modify medication
+      1. App displays list of medications
+      1. User selects medication they want
+      1. App displays "modify or delete?" and user picks accordingly
+      1. 
+    * Post Conditions:
+      * Database correctly displays new list of meds
+* **Use Case 5: Add pet's/family member's/child's medication to list**
 
 
 ***
