@@ -37,7 +37,7 @@ As she brushes her teeth, she thinks, “There has to be a simpler way to keep a
 
 ***
 ### **Business Requirement:**
-
+Provide users with an easy-to-use digital solution for tracking medications and supplements for multiple family members and pets, ensuring they take the right dosage at the right time, receive refill reminders, and have quick access to medication history.
 
 ***
 ### **Use Cases:**
