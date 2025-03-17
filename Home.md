@@ -46,7 +46,7 @@ Provide users with an easy-to-use digital solution for tracking medications and 
 
 ***
 ### **Constraints:**
-
+Must use .NET version 8 and produce a console project as the user interface.
 
 ***
 ### **Prototype:**
