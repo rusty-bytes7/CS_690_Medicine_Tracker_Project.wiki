@@ -42,6 +42,18 @@ Provide users with an easy-to-use digital solution for tracking medications and 
 ***
 ### **Use Cases:**
 * Functional and Non-functional Requirements as issues (with priority labels) with links here
+* Use Case 1: Medication and Supplement Tracking
+  * Actors: Primary user and medication tracker system
+  * Preconditions: User has properly installed application/program
+  * Trigger: User realizes they need a better way to track their medications and/or supplements
+  * Main Flow:
+    1. User opens application and adds details for morning pill and vitamin, including name, dosage, frequency, refill schedule
+    1. Marks medication as "taken" in app
+    1. App sends reminders when to take next medication
+    1. The next day, user wonders if they forgot to take a dose- they open the app, review history, and see they missed a dose
+    1. The app detects the user is running low on a prescription based on number of doses logged- once a prescription is picked up, the app can be reset to a new countdown
+  * Alternative flow:
+  * Post Conditions:
 
 
 ***
