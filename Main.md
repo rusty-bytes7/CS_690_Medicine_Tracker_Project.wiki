@@ -42,3 +42,7 @@ As she brushes her teeth, she thinks, “There has to be a simpler way to keep a
 ***
 ### **Use Cases:**
 * Functional and Non-functional Requirements as issues (with priority labels) with links here
+
+
+***
+### **Constraints:**
