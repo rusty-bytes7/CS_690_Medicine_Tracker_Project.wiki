@@ -31,6 +31,4 @@ _Evening_
 
 Back home, Rachel flips through her notebook, hoping to find where she wrote down her last refill dates. Instead, she finds grocery lists and random doodles. She sighs, realizing there’s no clear way to track what she’s taking, when, or how much.
 
-As she brushes her teeth, she thinks, “There has to be a simpler way to keep all this organized.”
-
-"
+As she brushes her teeth, she thinks, “There has to be a simpler way to keep all this organized.”"
