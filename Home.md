@@ -47,13 +47,19 @@ Provide users with an easy-to-use digital solution for tracking medications and 
   * Preconditions: User has properly installed application/program
   * Trigger: User realizes they need a better way to track their medications and/or supplements
   * Main Flow:
-    1. User opens application and adds details for morning pill and vitamin, including name, dosage, frequency, refill schedule
-    1. Marks medication as "taken" in app
-    1. App sends reminders when to take next medication
-    1. The next day, user wonders if they forgot to take a dose- they open the app, review history, and see they missed a dose
-    1. The app detects the user is running low on a prescription based on number of doses logged- once a prescription is picked up, the app can be reset to a new countdown
-  * Alternative flow:
+    1. User opens app and menu is displayed
+    1. User selects "Add medication"
+    1. User adds dosage info, like quantity and unit of measurement (pills, mg, mL, etc.)
+    1. App asks for frequency/user enters info (daily, weekly, etc.)
+    1. App asks for time when medication should be taken and user enters info
+    1. The medication confirms medication added and user taken to main menu
   * Post Conditions:
+    * Medication info added to text file or database
+    * User can view medication in application
+* Use Case 2: Track medication reminders
+* Use Case 3: View medication list for a user
+* Use Case 4: Remove or modify medication from list for a user
+* Use Case 5: Add pet's/family member's/child's medication to list
 
 
 ***
