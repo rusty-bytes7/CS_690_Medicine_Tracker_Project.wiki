@@ -41,20 +41,20 @@ Provide users with an easy-to-use digital solution for tracking medications and 
 
 ***
 ### **Use Cases:**
-* Functional and Non-functional Requirements as issues (with priority labels) with links here
-* **Use Case 1: Medication and Supplement Tracking**
+
+* **Use Case 1: Medication and Supplement Tracking** [Requirement](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/1)
   * Actors: Primary user and medication tracker system
   * Preconditions: User has properly installed application/program
   * Trigger: User realizes they need a better way to track their medications and/or supplements
   * Main Flow:
-    1. User opens app and menu is displayed
+    1. User opens app and menu is displayed [Requirement](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/7)
     1. User selects "Add medication"
     1. User adds dosage info, like quantity and unit of measurement (pills, mg, mL, etc.)
     1. App asks for frequency/user enters info (daily, weekly, etc.)
     1. App asks for time when medication should be taken and user enters info
-    1. The medication confirms medication added and user taken to main menu
+    1. The medication confirms medication added and user taken to main menu [Requirement](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/6)
   * Post Conditions:
-    * Medication info added to text file or database
+    * Medication info added to text file or database [Requirement](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/11)
     * User can view medication in application
 * **Use Case 2: Track medication reminders**
   * Actors: Primary user and medication tracker system
@@ -67,18 +67,18 @@ Provide users with an easy-to-use digital solution for tracking medications and 
       1. App displays list of reminders for medications
   * Post Conditions:
     * Database not changed, only viewed
-* **Use Case 3: View overall medication list for a user**
+* **Use Case 3: View overall medication list for a user** [Requirement](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/2)
   * Actors: Primary user and medication tracker system
   * Preconditions: User has properly installed application/program and has at least 1 medication stored in the database
-  * Trigger: User wants to see their full list of reminders for their medications
+  * Trigger: User wants to see their full list of reminders for their medications [Requirment](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/3)
   * Main Flow:
       1. User opens app and menu is displayed
       1. User selects "View medication list"
       1. User navigates to user for whom they want medication info
       1. App displays list of medications
   * Post Conditions:
-    * Database not changed, only viewed
-* **Use Case 4: Remove or modify medication from list for a user**
+    * Database not changed, only viewed or exported [Requirement](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/8)
+* **Use Case 4: Remove or modify medication from list for a user** [Requirment](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/4)
     * Actors: Primary user and medication tracker system
     * Preconditions: User has properly installed application/program and has at least 1 medication stored in the database
     * Trigger: User wants to delete or modify a medication
@@ -92,7 +92,7 @@ Provide users with an easy-to-use digital solution for tracking medications and 
       1. App performs correct action according to user input
     * Post Conditions:
       * Database correctly displays new list of meds
-* **Use Case 5: Add pet's/family member's/child's medication to list**
+* **Use Case 5: Add pet's/family member's/child's medication to list** [Requirement](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/5) [Requirement](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/12)
     * Actors: Primary user and medication tracker system, pet or child
     * Preconditions: User has properly installed application/program
     * Trigger: User wants to add a family member or pet to system
@@ -106,6 +106,9 @@ Provide users with an easy-to-use digital solution for tracking medications and 
     * Post Conditions:
         * Database correctly displays new list of meds for new member
 
+[System should be easy to use](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/9)
+[System should process user inputs quickly (Performance)](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/10)
+[System should handle errors gracefully](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/13)
 
 ***
 ### **Constraints:**
