@@ -106,8 +106,12 @@ Provide users with an easy-to-use digital solution for tracking medications and 
     * Post Conditions:
         * Database correctly displays new list of meds for new member
 
+* Other Requirements
+
 [System should be easy to use](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/9)
+
 [System should process user inputs quickly (Performance)](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/10)
+
 [System should handle errors gracefully](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/issues/13)
 
 ***
