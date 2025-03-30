@@ -5,3 +5,7 @@
 
 ## Use Case 2: User views medication reminders
 [![use-case-2.jpg](https://i.postimg.cc/HsMc5cFj/use-case-2.jpg)](https://postimg.cc/1f931tmZ)
+
+***
+## Use Case 3: User views overall medication list
+[![use-case-3.jpg](https://i.postimg.cc/jSmxRtsN/use-case-3.jpg)](https://postimg.cc/dhRPBMZt)
