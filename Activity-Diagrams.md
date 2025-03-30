@@ -9,3 +9,7 @@
 ***
 ## Use Case 3: User views overall medication list
 [![use-case-3.jpg](https://i.postimg.cc/jSmxRtsN/use-case-3.jpg)](https://postimg.cc/dhRPBMZt)
+
+***
+## Use Case 4: User wants to modify or delete a medication
+[![use-case-4.jpg](https://i.postimg.cc/Xq1MxkqF/use-case-4.jpg)](https://postimg.cc/RJtbZfcV)
