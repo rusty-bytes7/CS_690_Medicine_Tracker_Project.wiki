@@ -1,2 +1,7 @@
 ## Use Case 1: User adds medication
 [![use-case-1.jpg](https://i.postimg.cc/3wH1MHQJ/use-case-1.jpg)](https://postimg.cc/YvbYgZSJ)
+
+***
+
+## Use Case 2: User views medication reminders
+[![use-case-2.jpg](https://i.postimg.cc/HsMc5cFj/use-case-2.jpg)](https://postimg.cc/1f931tmZ)
