@@ -13,3 +13,7 @@
 ***
 ## Use Case 4: User wants to modify or delete a medication
 [![use-case-4.jpg](https://i.postimg.cc/Xq1MxkqF/use-case-4.jpg)](https://postimg.cc/RJtbZfcV)
+
+***
+## Use Case 5: User adds pet/family member
+[![use-case-5.jpg](https://i.postimg.cc/2jFP0mMG/use-case-5.jpg)](https://postimg.cc/23yc6pzL)
