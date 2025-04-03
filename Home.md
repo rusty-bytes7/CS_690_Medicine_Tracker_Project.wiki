@@ -119,7 +119,3 @@ Provide users with an easy-to-use digital solution for tracking medications and 
 Must use .NET version 8 and produce a console project as the user interface.
 
 Project must be completed by April 25th, 2025.
-
-***
-### **Prototype:**
-[![Untitled-2025-03-19-1506.png](https://i.postimg.cc/3JvQHqtH/Untitled-2025-03-19-1506.png)](https://postimg.cc/ZC4M8wkf)
