@@ -7,7 +7,7 @@ This application helps you keep track of medications and supplements for yoursel
 
 ## Getting Started
 
-### ✅ Requirements
+### Requirements
 - .NET 6.0 or later installed  
 - A terminal or command prompt
 
