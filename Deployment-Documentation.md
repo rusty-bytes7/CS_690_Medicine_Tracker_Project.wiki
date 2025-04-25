@@ -1,1 +1,1 @@
-## Please follow [this link](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/releases/tag/v1.0.0) for full deployment instructions.
+## Please follow [this link](https://github.com/rusty-bytes7/CS_690_Medicine_Tracker_Project/releases) for full deployment instructions.
